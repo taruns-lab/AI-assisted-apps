@@ -1,7 +1,7 @@
 # AI-assisted-apps
 Collection of small utility apps built with AI assistance. Each folder has code, screenshots, and a short README with features and how AI was used.
 
-##DAYMARK
+## DAYMARK
 Platform-MacOS only
 A simple app to manage and time your tasks.
 You can just add the name of any task, put a timer, and you are good to go.
