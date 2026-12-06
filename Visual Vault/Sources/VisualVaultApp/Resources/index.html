@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>Visual Vault</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="brand"><div class="brand-mark"><span class="icon icon-stack"></span></div><div><strong>Visual Vault</strong><small>MEDIA DISCOVERY</small></div></div>
+      <nav class="primary-nav" aria-label="Main navigation">
+        <button class="nav-item active" data-section="discover"><span class="icon icon-search"></span><span>Discover</span></button>
+        <button class="nav-item" data-section="downloads"><span class="icon icon-download"></span><span>Downloads</span><span class="nav-count" id="download-count"></span></button>
+        <button class="nav-item" data-section="favourites"><span class="icon icon-heart"></span><span>Favourites</span><span class="nav-count" id="favourite-count"></span></button>
+        <button class="nav-item" data-section="history"><span class="icon icon-history"></span><span>Search history</span></button>
+        <button class="nav-item" data-section="settings"><span class="icon icon-settings"></span><span>Settings</span></button>
+      </nav>
+      <div class="sidebar-bottom"><span class="status-dot"></span> Local library enabled</div>
+    </aside>
+    <main class="main-area">
+      <div class="window-drag"></div>
+      <div id="workspace"></div>
+    </main>
+  </div>
+  <div id="modal-root"></div>
+  <div id="toast-root" aria-live="polite"></div>
+  <input id="reference-file" type="file" accept="image/*" hidden>
+  <script src="app.js"></script>
+</body>
+</html>
